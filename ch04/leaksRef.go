@@ -21,7 +21,10 @@ type Data struct {
 func leakyFunction(data *Data) {
 	ch := make(chan bool) // Unbuffered channel that never receives
 	go func() {
-		ch <- true // This goroutine blocks forever, keeping 'data' alive
+		ch <- true // This goroutine blocks forever
+		// Using data after the blocking send makes the closure capture it,
+		// which keeps the Data object reachable and therefore alive.
+		_ = data.payload[0]
 	}()
 	// Function returns but goroutine is stuck, keeping reference to data
 }

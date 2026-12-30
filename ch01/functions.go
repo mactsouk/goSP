@@ -49,7 +49,7 @@ func main() {
 
 	// 3. Named return values.
 	area, perimeter := rectangleStats(5, 3)
-	fmt.Printf("Rectangle → A: %.2f, P: %.2f\n", area, perimeter)
+	fmt.Printf("Rectangle → Area: %.2f, Perimeter: %.2f\n", area, perimeter)
 
 	// 4. Variadic function.
 	joined := joinStrings("-", "Go", "is", "fast", "and", "fun")

@@ -18,7 +18,7 @@ func main() {
 		go func(id int) {
 			data := make([]byte, 5*1024*1024) // 5 MB slice per goroutine
 			for {
-				_ = data // Keep reference alive
+				data[0] += 1 // Use the slice to keep the reference alive
 				time.Sleep(500 * time.Millisecond)
 			}
 		}(i)

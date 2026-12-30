@@ -22,4 +22,6 @@ You can purchase **Practical Systems Programming in Go** from the following link
 
 - [Packt Publishing](https://www.packtpub.com/en-us/product/practical-systems-programming-in-go-9781806112197)
 
+Known errors in the book are listed in [Errata.md](Errata.md).
+
 
